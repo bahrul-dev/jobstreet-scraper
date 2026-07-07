@@ -1,0 +1,7 @@
+.env
+jobstreet.db
+jobstreet_*.db
+outputs/
+__pycache__/
+*.pyc
+chrome-debug/
