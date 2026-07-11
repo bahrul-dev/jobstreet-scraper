@@ -1,4 +1,5 @@
 # 💼 JobStreet Scraper + AI Analyzer
+![CI](https://github.com/bahrul-dev/jobstreet-scraper/actions/workflows/ci.yml/badge.svg)
 
 A production-grade web scraping pipeline for **JobStreet Indonesia** — built with Python, Selenium, SQLite, and Groq LLM. Features a full Streamlit dashboard with AI-powered job matching, deduplication engine, and professional Excel export.
 
